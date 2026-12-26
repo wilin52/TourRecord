@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/keystore
+未命名.jks
+
+# 本地 Gradle 缓存（沙箱/CI 中使用）
+.gradle-home
