@@ -10,6 +10,8 @@
 local.properties
 /keystore
 未命名.jks
+/app/debug
+/app/release
 
 # 本地 Gradle 缓存（沙箱/CI 中使用）
 .gradle-home
